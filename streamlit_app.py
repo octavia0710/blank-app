@@ -422,4 +422,4 @@ ALAT = [
          desc="Pemanas suhu sangat tinggi (muffle furnace) untuk pengabuan sampel organik dan penentuan kadar abu.",
          fungsi="Pengabuan bahan organik, penentuan kadar abu, sintesis keramik/oksida logam.",
          specs=[("Suhu maks","1000–1200 °C"),("Volume","2–20 L"),("Waktu pemanasan","30–60 menit ke suhu maks"),("Bahan ruang","Firebrick/Alumina")],
-         safety=["Gun
+         safety=["Gun"]
